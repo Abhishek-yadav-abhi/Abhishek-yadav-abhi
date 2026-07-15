@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋 I'm Abhishek Yadav
 
-<!--
-**Abhishek-yadav-abhi/Abhishek-yadav-abhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Final Year B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+💻 Full-Stack Web Developer (MERN)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☕ Java Programmer
+
+📚 Data Structures & Algorithms
+
+🚀 Passionate about building real-world applications
+
+---
+
+## 🚀 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Java
+- Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+### 🏡 Wonderlust – Airbnb Clone
+A full-stack property rental platform with authentication, image uploads, reviews, and listing management.
+
+### 🛣️ Find Your Way – Dijkstra Visualizer
+Interactive visualization of Dijkstra's Shortest Path Algorithm using JavaScript.
+
+### 🎵 PulseBox
+A responsive music player with playlist management and playback controls.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced MERN Stack
+- Data Structures & Algorithms
+- React Ecosystem
+
+---
+
+## 📫 Connect with Me
+
+GitHub: https://github.com/Abhishek-yadav-abhi
